@@ -1,0 +1,1 @@
+﻿Select ProizvodID,Naziv,Cena,CategoryID,c.Kategorija from product p inner join category c on c.catID = p.CategoryID
